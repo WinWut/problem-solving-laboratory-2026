@@ -30,6 +30,7 @@ int main(){
             }
             
             if(isZero){
+                cout<<"\n";
                 break;
             }
 
@@ -39,7 +40,7 @@ int main(){
                     station.push(next);
                     next++;
                 }
-                if(station.top()==atrain && !station.empty()){
+                if(!station.empty() && station.top()==atrain){
                     station.pop();
                 }else{
                     isNo=true;
